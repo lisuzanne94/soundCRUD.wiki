@@ -4,5 +4,5 @@ Welcome to the SoundCRUD wiki!
 - [MVP List](https://github.com/lisuzanne94/soundCRUD/wiki/MVP-List)
 - [Schema](https://github.com/lisuzanne94/soundCRUD/wiki/Schema)
 - [Sample State](https://github.com/lisuzanne94/soundCRUD/wiki/Sample-State)
-- Frontend Routes & Components
-- Backend Routes
+- [Frontend Routes](https://github.com/lisuzanne94/soundCRUD/wiki/Frontend-Routes)
+- [Backend Routes](https://github.com/lisuzanne94/soundCRUD/wiki/Backend-Routes)
