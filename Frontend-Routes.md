@@ -17,21 +17,21 @@
   * `NavBar`
   * `TrackIndex`
     * `TrackItem`
-  * `ContinuousPlayBar`
+  * `TrackPlayBar`
 * `/users/:userId`
   * `NavBar`
   * `UserProfile`
     * `UserTrackList`
       * `TrackItem`
-  * `ContinuousPlayBar`
+  * `TrackPlayBar`
 * `/upload`
     * `TrackUploadForm`
-  * `ContinuousPlayBar`
+  * `TrackPlayBar`
 * `/tracks/trackId`
   * `TrackItemShow`
     * `CommentForm`
     * `CommentsIndex`
-  * `ContinuousPlayBar`
+  * `TrackPlayBar`
 
 ## Modals:
 * Signup
