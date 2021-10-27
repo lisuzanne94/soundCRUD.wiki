@@ -27,7 +27,7 @@
 * `/upload`
     * `TrackUploadForm`
   * `TrackPlayBar`
-* `/tracks/trackId`
+* `/tracks/:trackId`
   * `TrackItemShow`
     * `CommentForm`
     * `CommentsIndex`
