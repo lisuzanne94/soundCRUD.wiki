@@ -20,4 +20,4 @@
 
 ### `comments`
 * `POST /api/tracks/:id/comments` - create a comment
-* `DELETE /api/tracks/:id/comments/:commentId` - delete a comment
+* `DELETE /api/tracks/:id/comments/:comment_id` - delete a comment
