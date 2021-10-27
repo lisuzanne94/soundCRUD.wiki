@@ -8,7 +8,7 @@ SoundCRUD is a SoundCloud clone where users can discover, play, and share music.
 - Users can use a demo login account to use the site
 - Limiting certain features unless user is logged in
 ### 3. Tracks (2 days)
-- Users can upload/edit/delete tracks
+- Users can view/upload/edit/delete tracks (read, create, update, delete) 
 - Users can view the discover page (list of tracks)
 - Adequate styling
 - Smooth, bug-free navigation
