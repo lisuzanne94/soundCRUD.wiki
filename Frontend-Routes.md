@@ -30,7 +30,8 @@
 * `/tracks/:trackId`
   * `TrackItemShow`
     * `CommentForm`
-    * `CommentsIndex`
+    * `CommentIndex`
+      * `CommentItem`
   * `TrackPlayBar`
 
 ## Modals:
