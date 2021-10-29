@@ -4,18 +4,15 @@
         users: {
             12: {
                 id: 12,
-                username: "cerealfirst",
-                email: "cereal@milk.com"
+                username: "givemefood"
             },
             23: {
                 id: 23,
                 username: "ilovepotatoes",
-                email: "spud@potatoes.com"
             },
             99: {
                 id: 99,
                 username: "teddypup",
-                email: "teddy@labradors.com"
             }
         },
         tracks: {
