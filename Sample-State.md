@@ -22,37 +22,37 @@
             2: {
                 id: 2,
                 title: "Shiki No Uta",
-                uploader_id: 12
+                uploaderId: 12
             },
             35: {
                 id: 35,
                 title: "Numb",
-                uploader_id: 37
+                uploaderId: 37
             },
             76: {
                 id: 76,
                 title: "Rolling Star",
-                uploader_id: 91
+                uploaderId: 91
             }
         },
         comments: {
             5: {
                 id: 5,
                 body: "lOvE tHiS sOnG!!"
-                commenter_id: 23,
-                track_id: 57
+                commenterId: 23,
+                trackId: 57
             },
             55: {
                 id: 55,
                 body: "Best song from Bleach, hands down."
-                commenter_id: 6,
-                track_id: 76
+                commenterId: 6,
+                trackId: 76
             },
             89: {
                 id: 89,
                 body: "tbt!!!",
-                commenter_id: 88,
-                track_id: 2
+                commenterId: 88,
+                trackId: 2
             }
         }
     },
