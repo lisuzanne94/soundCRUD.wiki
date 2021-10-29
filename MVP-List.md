@@ -14,17 +14,19 @@ SoundCRUD is a SoundCloud clone where users can discover, play, and share music.
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
 ### 4. Continuous Play (2 days)
-- Users can play songs with a progress bar continuously
+- Users can play/pause a track
+- Play bar will play continuously on all pages
+- Play bar will track progress of song
 - Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
 ### 5. Comments (2 days)
-- Users can leave comments on track pages if logged in
+- Users can leave comments on a track's page
+- Limit commenting ability to users who are logged in
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
 ### 6. User Pages (2 days)
-- Users that have an account can have their own user page 
+- Users can have their own user page 
+- Limiting this feature to users who have an account
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
