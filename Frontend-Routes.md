@@ -10,7 +10,7 @@
 ## If not logged in:
 * `/` 
   * `Splash`
-  * `LoginForm`
+  * `SessionForm`
 
 ## If logged in:
 * `/discover`
