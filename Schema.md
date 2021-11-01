@@ -23,6 +23,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 - `uploader_id` references `users`
+- index on `title`
 - index on `uploader_id`
 
 ## `comments`
