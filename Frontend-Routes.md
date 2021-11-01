@@ -4,7 +4,6 @@
 * Root
   * App
     * `NavBar`
-      * `NavLinks`
     * [ Main Component ] 
 
 ## If not logged in:
