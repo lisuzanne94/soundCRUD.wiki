@@ -2,7 +2,7 @@ Welcome to the SoundCRUD wiki!
 
 # SoundCRUD Design Documents
 
-soundCRUD Live _(link coming soon!)_
+[soundCRUD Live](https://soundcrud.herokuapp.com/#/)
 
 - [MVP List](https://github.com/lisuzanne94/soundCRUD/wiki/MVP-List)
 - [Schema](https://github.com/lisuzanne94/soundCRUD/wiki/Schema)
